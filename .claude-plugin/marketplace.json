@@ -1,0 +1,30 @@
+{
+  "name": "seo-blog-generator",
+  "version": "1.0.0",
+  "description": "2 SEO skills for developers, bloggers, and marketers. Generate fully optimized blog posts with keyword research, SEO, AEO, GEO, programmatic SEO, and off-page SEO — all from a single command.",
+  "author": {
+    "name": "Ajay",
+    "url": "https://github.com/ajayupadhyay111"
+  },
+  "repository": "https://github.com/ajayupadhyay111/seo-blog-generator",
+  "license": "MIT",
+  "skills": [
+    "blog",
+    "blog-research"
+  ],
+  "categories": [
+    "SEO",
+    "Content Marketing",
+    "Blogging"
+  ],
+  "tags": [
+    "seo",
+    "aeo",
+    "geo",
+    "blog",
+    "content",
+    "keyword-research",
+    "programmatic-seo",
+    "technical-writing"
+  ]
+}
